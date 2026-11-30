@@ -1,0 +1,58 @@
+{
+  "smes": [
+    {
+      "id": "bd7a1b67-b70a-472f-8aef-5eaca21c3134",
+      "name": "Elena Rostova",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "dccf5ab9-876b-4582-86bb-fa596294c11a",
+      "name": "Marcus Vance",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "606a6651-97f0-42f4-bc07-bac99b38a344",
+      "name": "Priya Nair",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "4a876c25-9dd8-4bce-869a-45354a4731cc",
+      "name": "David Chen",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "b6807955-7ba3-48d6-a1f2-a66b87ebb817",
+      "name": "Sofia Alvarez",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "f746576b-68b3-42cb-9b0d-46a4cce42077",
+      "name": "Liam O’Connor",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "712e8f54-6638-42d5-bf6a-f68b0557cd74",
+      "name": "Amara Okafor",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "2b96f361-8ee3-40fe-b850-f5794633263c",
+      "name": "Noah Lindqvist",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "8b21cdd0-1357-4a59-b39f-1c7b7fd59814",
+      "name": "Hannah Kim",
+      "createdAt": 1796069646261
+    },
+    {
+      "id": "006a51f7-6344-4724-9946-fe14a6e09359",
+      "name": "Tariq Hassan",
+      "createdAt": 1796069646261
+    }
+  ],
+  "breaks": [],
+  "operationalDay": "2026-11-30",
+  "lastResetAt": 1796069654032,
+  "officeTimezone": "America/Los_Angeles"
+}
